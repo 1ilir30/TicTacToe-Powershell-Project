@@ -1,0 +1,48 @@
+Tic-Tac-Toe Regeln:
+
+- Zwei Spieler (X und O) setzen abwechselnd ihre Symbole auf einem 3×3-Raster.
+- Ziel ist es, drei eigene Symbole in einer Reihe (horizontal, vertikal oder diagonal) zu platzieren.
+
+
+Spielvorbereitung:
+
+Das Spielbrett besteht aus 9 Feldern, nummeriert von 1 bis 9:
+
+ 1 | 2 | 3
+---+---+---
+ 4 | 5 | 6
+---+---+---
+ 7 | 8 | 9
+
+Spieler X beginnt immer zuerst.
+
+
+
+Spielablauf:
+
+- Spieler waehlen abwechselnd ein freies Feld, indem sie die Zahl des Feldes eingeben.
+- Das Symbol des Spielers wird auf das gewaehlte Feld gesetzt.
+- Das Spiel prueft nach jedem Zug, ob ein Spieler gewonnen hat oder das Brett voll ist.
+
+
+
+Gewinnbedingungen:
+
+- Ein Spieler gewinnt, wenn er drei seiner Symbole in einer Reihe hat:
+- Horizontal: 1-2-3, 4-5-6, 7-8-9
+- Vertikal: 1-4-7, 2-5-8, 3-6-9
+- Diagonal: 1-5-9, 3-5-7
+
+
+
+Unentschieden:
+
+- Wenn das Brett voll ist und kein Spieler drei Symbole in einer Reihe hat, endet das Spiel unentschieden.
+
+
+
+Tipps fuer den Spieler:
+
+- Versuche zuerst, drei Symbole in einer Reihe zu bilden.
+- Blockiere den Gegner, wenn er kurz davor ist, drei Symbole in einer Reihe zu haben.
+- Beginne am besten in der Mitte oder in einer Ecke fuer mehr Gewinnmoeglichkeiten.
